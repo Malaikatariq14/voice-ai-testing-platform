@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pytest
+httpx
+sounddevice
+soundfile
+numpy
+matplotlib
+scipy
